@@ -1,38 +1,328 @@
+
 <!doctype html>
 <html lang="en">
+
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Pretty Picks — wear the vibe. Discover jewellery and nail sets.">
-<title>Pretty Picks | Wear the Vibe</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="description" content="Pretty Picks — wear the vibe. Discover jewellery and nail sets.">
+
+    <title>Pretty Picks | Wear the Vibe</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
-<div class="announcement">A little sparkle, a lot of personality ✨ &nbsp; Welcome to Pretty Picks</div>
-<header class="site-header">
-  <a class="brand" href="#home"><img src="assets/pretty-picks-logo.webp" alt="Pretty Picks — Wear the Vibe"></a>
-  <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
-  <nav id="mainNav"><a href="#home">Home</a><a href="#shop">Shop</a><a href="#about">Our Story</a><a href="#contact">Contact</a><a href="auth.html" id="accountNav">Login / Sign up</a></nav>
-  <button class="bag-button" id="openCart" aria-label="Open shopping bag">Bag <span id="cartCount">0</span></button>
-</header>
-<main>
-<section class="hero" id="home">
-  <div class="hero-copy"><span class="eyebrow">JEWELLERY · NAILS · YOU</span><h1>Little details.<br><em>Big main-character</em><br>energy.</h1><p>Find the pieces that feel like you. From everyday sparkle to nails that complete the whole look.</p><a class="btn btn-dark" href="#shop">Explore the picks <span>↗</span></a><div class="hero-note">Made for your kind of pretty <span>♡</span></div></div>
-  <div class="hero-art"><div class="hero-circle"></div><div class="hero-sticker">WEAR<br>THE VIBE<br>✦</div><div class="hero-product product-earrings">✧<small>YOUR DAILY<br>SPARKLE</small></div><div class="hero-product product-nails"><span>♡</span><small>NAIL YOUR<br>LOOK</small></div><div class="hero-caption">THE PRETTY EDIT / 01</div></div>
-</section>
-<section class="ticker"><div>PRETTY THINGS FOR EVERY VERSION OF YOU &nbsp; ✦ &nbsp; PRETTY THINGS FOR EVERY VERSION OF YOU &nbsp; ✦ &nbsp;</div></section>
-<section class="section shop-section" id="shop">
-  <div class="section-heading"><div><span class="eyebrow">THE GOOD STUFF</span><h2>Find your <em>pretty.</em></h2></div><div class="filters" id="filters"><button class="filter active" data-filter="All">All picks</button></div></div>
-  <div class="product-grid" id="productGrid"><div class="loading">Finding your pretty picks…</div></div>
-</section>
-<section class="about-section" id="about"><div class="about-art"><div class="about-big">PP</div><span class="about-stamp">A LITTLE<br>EXTRA ✦</span></div><div class="about-copy"><span class="eyebrow">HELLO, PRETTY</span><h2>Not just accessories.<br><em>It's your vibe.</em></h2><p>Pretty Picks is your happy place for feel-good jewellery and nail looks. We believe the little details can change your whole mood — a favourite pair of earrings, a fresh set of nails, or that one piece you never want to take off.</p><p>Pick what you love. Style it your way. Wear the vibe.</p><a href="#shop" class="text-link">Meet your next favourite <span>→</span></a></div></section>
-<section class="quote-strip"><span>♡</span><p>“Pretty is a feeling. Make it yours.”</p><span>♡</span></section>
-<section class="contact-section section" id="contact"><div class="contact-intro"><span class="eyebrow">LET'S TALK PRETTY</span><h2>Have a little<br><em>something to ask?</em></h2><p>We'd love to hear from you. Send us a note and our team will get back to you.</p><div class="contact-detail"><span>EMAIL US</span><a href="mailto:hello@prettypicks.com">hello@prettypicks.com</a></div><div class="contact-detail"><span>FOLLOW THE VIBE</span><div class="social-links"><a href="https://instagram.com/" target="_blank" rel="noopener">Instagram ↗</a><a href="https://facebook.com/" target="_blank" rel="noopener">Facebook ↗</a><a href="https://tiktok.com/" target="_blank" rel="noopener">TikTok ↗</a></div></div></div>
-<form class="contact-form" id="contactForm"><label>Your name<input name="name" required placeholder="What should we call you?"></label><label>Email address<input type="email" name="email" required placeholder="you@example.com"></label><label>Subject<input name="subject" placeholder="What's on your mind?"></label><label>Your message<textarea name="message" required rows="4" placeholder="Write us a little note…"></textarea></label><button class="btn btn-dark" type="submit">Send message <span>↗</span></button><p class="form-message" id="contactMessage" aria-live="polite"></p></form></section>
-</main>
-<footer><a href="#home" class="footer-brand">Pretty Picks<span>WEAR THE VIBE</span></a><p>Little details. Big energy. © <span id="year"></span> Pretty Picks.</p><a href="admin/login.html" class="admin-link">Admin</a></footer>
-<div class="overlay" id="cartOverlay"></div><aside class="cart-drawer" id="cartDrawer" aria-label="Shopping bag"><div class="drawer-head"><div><span class="eyebrow">YOUR FAVOURITES</span><h3>Your bag <span id="drawerCount">(0)</span></h3></div><button class="icon-button" id="closeCart" aria-label="Close bag">×</button></div><div id="cartItems" class="cart-items"><p class="empty-cart">Your bag is waiting for something pretty ♡</p></div><div class="cart-bottom"><div class="cart-total"><span>Subtotal</span><strong id="cartTotal">Rs. 0</strong></div><button class="btn btn-dark full-width" id="checkoutBtn">Continue to checkout ↗</button><p class="tiny-note">Delivery details will be collected at checkout.</p></div></aside>
-<div class="modal-backdrop" id="checkoutModal"><form class="checkout-modal" id="checkoutForm"><button type="button" class="modal-close" id="closeCheckout">×</button><span class="eyebrow">ALMOST YOURS</span><h2>Checkout</h2><p class="muted">Share your details so we can confirm your order.</p><label>Full name<input name="name" required></label><label>Email<input type="email" name="email" required></label><label>Phone number<input name="phone" required></label><label>Delivery address<textarea name="address" required rows="3"></textarea></label><p id="checkoutMessage" class="form-message"></p><button class="btn btn-dark full-width" type="submit">Place my order ♡</button></form></div>
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="config.js"></script><script src="js/supabase-client.js"></script><script src="js/app.js"></script>
-</body></html>
+
+    <div class="announcement">
+        A little sparkle, a lot of personality ✨ &nbsp; Welcome to Pretty Picks
+    </div>
+
+    <header class="site-header">
+
+        <a class="brand" href="#home">
+            <img src="assets/pretty-picks-logo.webp" alt="Pretty Picks — Wear the Vibe">
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+
+        <nav id="mainNav">
+            <a href="#home">Home</a>
+            <a href="#shop">Shop</a>
+            <a href="#about">Our Story</a>
+            <a href="#contact">Contact</a>
+            <a href="auth.html" id="accountNav">Login / Sign up</a>
+        </nav>
+
+        <button class="bag-button" id="openCart" aria-label="Open shopping bag">
+            Bag <span id="cartCount">0</span>
+        </button>
+
+    </header>
+
+    <main>
+
+        <section class="hero" id="home">
+
+            <div class="hero-copy">
+                <span class="eyebrow">JEWELLERY · NAILS · </span>
+
+                <h1>
+                    Little details.<br>
+                    <em>Big main-character</em><br>
+                    energy.
+                </h1>
+
+                <p>
+                    Find the pieces that feel like you. From everyday sparkle to nails that complete the whole look.
+                </p>
+
+                <a class="btn btn-dark" href="#shop">
+                    Explore the picks <span>↗</span>
+                </a>
+
+                <div class="hero-note">
+                    Made for your kind of pretty <span>♡</span>
+                </div>
+            </div>
+
+            <div class="hero-art">
+                <div class="hero-circle"></div>
+
+                <div class="hero-sticker">
+                    WEAR<br>
+                    THE VIBE<br>
+                    ✦
+                </div>
+
+                <div class="hero-product product-earrings">
+                    ✧
+                    <small>YOUR DAILY<br>SPARKLE</small>
+                </div>
+
+                <div class="hero-product product-nails">
+                    <span>♡</span>
+                    <small>NAIL YOUR<br>LOOK</small>
+                </div>
+
+                <div class="hero-caption">THE PRETTY EDIT / 01</div>
+            </div>
+
+        </section>
+
+        <section class="ticker">
+            <div>
+                PRETTY THINGS FOR EVERY VERSION OF YOU &nbsp; ✦ &nbsp; PRETTY THINGS FOR EVERY VERSION OF YOU &nbsp; ✦ &nbsp;
+            </div>
+        </section>
+
+        <section class="section shop-section" id="shop">
+
+            <div class="section-heading">
+
+                <div>
+                    <span class="eyebrow">THE GOOD STUFF</span>
+                    <h2>Find your <em>pretty.</em></h2>
+                </div>
+
+                <div class="filters" id="filters">
+                    <button class="filter active" data-filter="All">All picks</button>
+                </div>
+
+            </div>
+
+            <div class="product-grid" id="productGrid">
+                <div class="loading">Finding your pretty picks…</div>
+            </div>
+
+        </section>
+
+        <section class="about-section" id="about">
+
+            <div class="about-art">
+                <div class="about-big">PP</div>
+                <span class="about-stamp">A LITTLE<br>EXTRA ✦</span>
+            </div>
+
+            <div class="about-copy">
+                <span class="eyebrow">HELLO, PRETTY</span>
+
+                <h2>
+                    Not just accessories.<br>
+                    <em>It's your vibe.</em>
+                </h2>
+
+                <p>
+                    Pretty Picks is your happy place for feel-good jewellery and nail looks. We believe the little details can change your whole mood — a favourite pair of earrings, a fresh set of nails, or that one piece you never want to take off.
+                </p>
+
+                <p>
+                    Pick what you love. Style it your way. Wear the vibe.
+                </p>
+
+                <a href="#shop" class="text-link">
+                    Meet your next favourite <span>→</span>
+                </a>
+            </div>
+
+        </section>
+
+        <section class="quote-strip">
+            <span>♡</span>
+            <p>“Pretty is a feeling. Make it yours.”</p>
+            <span>♡</span>
+        </section>
+
+        <section class="contact-section section" id="contact">
+
+            <div class="contact-intro">
+
+                <span class="eyebrow">LET'S TALK PRETTY</span>
+
+                <h2>
+                    Have a little<br>
+                    <em>something to ask?</em>
+                </h2>
+
+                <p>
+                    We'd love to hear from you. Send us a note and our team will get back to you.
+                </p>
+
+                <div class="contact-detail">
+                    <span>EMAIL US</span>
+                    <a href="mailto:hello@prettypicks.com">hello@prettypicks.com</a>
+                </div>
+
+                <div class="contact-detail">
+                    <span>FOLLOW THE VIBE</span>
+
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/pretty.picks.co?cnvx=YWhzM2MwcHQ4MWkx" target="_blank" rel="noopener">Instagram ↗</a>
+                        <a href="https://www.facebook.com/people/Pretty-Picks/61575103573204/?rdid=sfezFXO2nk8Bk9Hn&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F19RB8tGM9G%2F" target="_blank" rel="noopener">Facebook ↗</a>
+                    </div>
+                </div>
+
+            </div>
+
+            <form class="contact-form" id="contactForm">
+
+                <label>
+                    Your name
+                    <input name="name" required placeholder="What should we call you?">
+                </label>
+
+                <label>
+                    Email address
+                    <input type="email" name="email" required placeholder="you@example.com">
+                </label>
+
+                <label>
+                    Subject
+                    <input name="subject" placeholder="What's on your mind?">
+                </label>
+
+                <label>
+                    Your message
+                    <textarea name="message" required rows="4" placeholder="Write us a little note…"></textarea>
+                </label>
+
+                <button class="btn btn-dark" type="submit">
+                    Send message <span>↗</span>
+                </button>
+
+                <p class="form-message" id="contactMessage" aria-live="polite"></p>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer>
+
+        <a href="#home" class="footer-brand">
+            Pretty Picks
+            <span>WEAR THE VIBE</span>
+        </a>
+
+        <p>
+            Little details. Big energy. © <span id="year"></span> Pretty Picks.
+        </p>
+
+        <a href="admin/login.html" class="admin-link">Admin</a>
+
+    </footer>
+
+    <div class="overlay" id="cartOverlay"></div>
+
+    <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping bag">
+
+        <div class="drawer-head">
+
+            <div>
+                <span class="eyebrow">YOUR FAVOURITES</span>
+                <h3>Your bag <span id="drawerCount">(0)</span></h3>
+            </div>
+
+            <button class="icon-button" id="closeCart" aria-label="Close bag">×</button>
+
+        </div>
+
+        <div id="cartItems" class="cart-items">
+            <p class="empty-cart">Your bag is waiting for something pretty ♡</p>
+        </div>
+
+        <div class="cart-bottom">
+
+            <div class="cart-total">
+                <span>Subtotal</span>
+                <strong id="cartTotal">Rs. 0</strong>
+            </div>
+
+            <button class="btn btn-dark full-width" id="checkoutBtn">
+                Continue to checkout ↗
+            </button>
+
+            <p class="tiny-note">Delivery details will be collected at checkout.</p>
+
+        </div>
+
+    </aside>
+
+    <div class="modal-backdrop" id="checkoutModal">
+
+        <form class="checkout-modal" id="checkoutForm">
+
+            <button type="button" class="modal-close" id="closeCheckout">×</button>
+
+            <span class="eyebrow">ALMOST YOURS</span>
+
+            <h2>Checkout</h2>
+
+            <p class="muted">
+                Share your details so we can confirm your order.
+            </p>
+
+            <label>
+                Full name
+                <input name="name" required>
+            </label>
+
+            <label>
+                Email
+                <input type="email" name="email" required>
+            </label>
+
+            <label>
+                Phone number
+                <input name="phone" required>
+            </label>
+
+            <label>
+                Delivery address
+                <textarea name="address" required rows="3"></textarea>
+            </label>
+
+            <p id="checkoutMessage" class="form-message"></p>
+
+            <button class="btn btn-dark full-width" type="submit">
+                Place my order ♡
+            </button>
+
+        </form>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="config.js"></script>
+    <script src="js/supabase-client.js"></script>
+    <script src="js/app.js"></script>
+
+</body>
+
+</html>

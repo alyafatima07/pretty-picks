@@ -1,1 +1,84 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>My Account | Pretty Picks</title><link rel="stylesheet" href="css/style.css"></head><body class="dashboard-body"><main class="account-main"><header class="dash-header"><div><span class="eyebrow">PRETTY PICKS / CUSTOMER SPACE</span><h1>My account</h1></div><div><a class="btn btn-outline" href="index.html">Shop</a> <button class="btn btn-dark" id="customerLogout">Sign out</button></div></header><section class="dash-card"><span class="eyebrow">YOUR DETAILS</span><h2 id="welcomeName">Welcome!</h2><form id="profileForm" class="profile-form"><label>Full name<input name="full_name" required></label><label>Phone<input name="phone"></label><label>Delivery address<textarea name="address" rows="3"></textarea></label><p class="form-message" id="profileMessage"></p><button class="btn btn-dark">Save details</button></form></section><section class="dash-card"><span class="eyebrow">YOUR PURCHASES</span><h2>Order history</h2><div id="customerOrders" class="table-wrap">Loading your orders…</div></section></main><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="config.js"></script><script src="js/supabase-client.js"></script><script src="js/account.js"></script></body></html>
+
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+
+    <title>My Account | Pretty Picks</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="dashboard-body">
+
+    <main class="account-main">
+
+        <header class="dash-header">
+
+            <div>
+                <span class="eyebrow">PRETTY PICKS / CUSTOMER SPACE</span>
+                <h1>My account</h1>
+            </div>
+
+            <div>
+                <a class="btn btn-outline" href="index.html">Shop</a>
+                <button class="btn btn-dark" id="customerLogout">Sign out</button>
+            </div>
+
+        </header>
+
+        <section class="dash-card">
+
+            <span class="eyebrow">YOUR DETAILS</span>
+
+            <h2 id="welcomeName">Welcome!</h2>
+
+            <form id="profileForm" class="profile-form">
+
+                <label>
+                    Full name
+                    <input name="full_name" required>
+                </label>
+
+                <label>
+                    Phone
+                    <input name="phone">
+                </label>
+
+                <label>
+                    Delivery address
+                    <textarea name="address" rows="3"></textarea>
+                </label>
+
+                <p class="form-message" id="profileMessage"></p>
+
+                <button class="btn btn-dark">Save details</button>
+
+            </form>
+
+        </section>
+
+        <section class="dash-card">
+
+            <span class="eyebrow">YOUR PURCHASES</span>
+
+            <h2>Order history</h2>
+
+            <div id="customerOrders" class="table-wrap">
+                Loading your orders…
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="config.js"></script>
+    <script src="js/supabase-client.js"></script>
+    <script src="js/account.js"></script>
+
+</body>
+
+</html>
